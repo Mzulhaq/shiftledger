@@ -13,9 +13,9 @@ Review focus: tied ECDF samples, threshold equality, all-missing windows, concur
 
 Files: core.py, cli.py, tests/test_core.py, package/locks/CI, examples and README.
 Interfaces: parse_json(bytes)->object; reference(payload)->normalized dict; compare(reference, rows)->report dict; ks_distance(observed_a, observed_b)->float.
-- [ ] Write failing tests for hand-computed KS cases/ties/symmetry, equal threshold, missingness-only alerts, numeric insufficiency, contract boundaries and redacted CLI errors.
-- [ ] Implement strict bounded parsing, numeric comparisons and `shiftledger compare reference.json window.json`; validate known example outputs.
-- [ ] Run suite/Ruff/setup/CLI; scan, verify identity, create repository and push foundation. Record CI.
+- [x] Write failing tests for hand-computed KS cases/ties/symmetry, equal threshold, missingness-only alerts, numeric insufficiency, contract boundaries and redacted CLI errors.
+- [x] Implement strict bounded parsing, numeric comparisons and `shiftledger compare reference.json window.json`; validate known example outputs.
+- [x] Run suite/Ruff/setup/CLI; scan, verify identity, create repository and push foundation. Record CI.
 
 ## 2. Persistence and HTTP
 

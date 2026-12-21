@@ -2,7 +2,9 @@
 
 Research checked on December 21, 2026. The three employer-hosted postings below displayed application options when checked. They illustrate relevant engineering skills for entry-level and associate Python/backend roles, with applied AI infrastructure as a secondary focus. Availability and eligibility may change.
 
-## Skills demonstrated by the project
+## Skills targeted by the project
+
+Implementation status is tracked in the README; the descriptions below include the planned evaluation milestone until that milestone is verified.
 
 - **Backend engineering:** Python, FastAPI request validation and endpoints, SQLite persistence, atomic report writes, immutable reference versions, error handling and automated tests.
 - **Data monitoring:** compare numeric input distributions against frozen reference samples using empirical two-sample Kolmogorov–Smirnov (KS) distance and changes in missing-value rates. Record the reference version and retain report summaries for reproducibility.
