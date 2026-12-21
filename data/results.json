@@ -1,0 +1,719 @@
+{
+  "calibration_windows": 20,
+  "reference_name": "synthetic-v1",
+  "thresholds": {
+    "ks": 0.16453125,
+    "missing": 0.05,
+    "mean": 0.31188866486
+  },
+  "case_count": 60,
+  "methods": {
+    "ks_missing": {
+      "tp": 36,
+      "tn": 12,
+      "fp": 0,
+      "fn": 12,
+      "precision": 1.0,
+      "recall": 0.75,
+      "false_positive_rate": 0.0
+    },
+    "mean_only": {
+      "tp": 12,
+      "tn": 12,
+      "fp": 0,
+      "fn": 36,
+      "precision": 1.0,
+      "recall": 0.25,
+      "false_positive_rate": 0.0
+    }
+  },
+  "families": {
+    "dependence": {
+      "cases": 12,
+      "ks_missing": 0,
+      "mean_only": 0
+    },
+    "location": {
+      "cases": 12,
+      "ks_missing": 12,
+      "mean_only": 12
+    },
+    "missing": {
+      "cases": 12,
+      "ks_missing": 12,
+      "mean_only": 0
+    },
+    "nominal": {
+      "cases": 12,
+      "ks_missing": 0,
+      "mean_only": 0
+    },
+    "spread": {
+      "cases": 12,
+      "ks_missing": 12,
+      "mean_only": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "1000-nominal",
+      "family": "nominal",
+      "shifted": false,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.07421875,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.068703478788
+    },
+    {
+      "id": "1000-location",
+      "family": "location",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": true,
+      "complete": true,
+      "max_ks": 0.828125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 2.653748890363
+    },
+    {
+      "id": "1000-spread",
+      "family": "spread",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.28125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.068715406095
+    },
+    {
+      "id": "1000-missing",
+      "family": "missing",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.094623161765,
+      "max_missing_delta": 0.3359375,
+      "max_mean_shift": 0.106724673843
+    },
+    {
+      "id": "1000-dependence",
+      "family": "dependence",
+      "shifted": true,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.07421875,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.068703478788
+    },
+    {
+      "id": "1001-nominal",
+      "family": "nominal",
+      "shifted": false,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.109375,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.032051261586
+    },
+    {
+      "id": "1001-location",
+      "family": "location",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": true,
+      "complete": true,
+      "max_ks": 0.83984375,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 2.625949595562
+    },
+    {
+      "id": "1001-spread",
+      "family": "spread",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.265625,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.032048019213
+    },
+    {
+      "id": "1001-missing",
+      "family": "missing",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.12578125,
+      "max_missing_delta": 0.3359375,
+      "max_mean_shift": 0.074446813304
+    },
+    {
+      "id": "1001-dependence",
+      "family": "dependence",
+      "shifted": true,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.109375,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.032051261586
+    },
+    {
+      "id": "1002-nominal",
+      "family": "nominal",
+      "shifted": false,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.06640625,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.007083368935
+    },
+    {
+      "id": "1002-location",
+      "family": "location",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": true,
+      "complete": true,
+      "max_ks": 0.84765625,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 2.600981702911
+    },
+    {
+      "id": "1002-spread",
+      "family": "spread",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.25,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.007085800715
+    },
+    {
+      "id": "1002-missing",
+      "family": "missing",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.078722426471,
+      "max_missing_delta": 0.3359375,
+      "max_mean_shift": 0.107531528807
+    },
+    {
+      "id": "1002-dependence",
+      "family": "dependence",
+      "shifted": true,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.06640625,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.007083368935
+    },
+    {
+      "id": "1003-nominal",
+      "family": "nominal",
+      "shifted": false,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.078125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.157963871114
+    },
+    {
+      "id": "1003-location",
+      "family": "location",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": true,
+      "complete": true,
+      "max_ks": 0.859375,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 2.739859830305
+    },
+    {
+      "id": "1003-spread",
+      "family": "spread",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.26171875,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.157975003268
+    },
+    {
+      "id": "1003-missing",
+      "family": "missing",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.088648897059,
+      "max_missing_delta": 0.3359375,
+      "max_mean_shift": 0.180951668568
+    },
+    {
+      "id": "1003-dependence",
+      "family": "dependence",
+      "shifted": true,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.078125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.157963871114
+    },
+    {
+      "id": "1004-nominal",
+      "family": "nominal",
+      "shifted": false,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.09375,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.106563536335
+    },
+    {
+      "id": "1004-location",
+      "family": "location",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": true,
+      "complete": true,
+      "max_ks": 0.8125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 2.497023121244
+    },
+    {
+      "id": "1004-spread",
+      "family": "spread",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.28515625,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.106555982374
+    },
+    {
+      "id": "1004-missing",
+      "family": "missing",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.096277573529,
+      "max_missing_delta": 0.3359375,
+      "max_mean_shift": 0.108277150605
+    },
+    {
+      "id": "1004-dependence",
+      "family": "dependence",
+      "shifted": true,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.09375,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.106563536335
+    },
+    {
+      "id": "1005-nominal",
+      "family": "nominal",
+      "shifted": false,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.11328125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.092795447528
+    },
+    {
+      "id": "1005-location",
+      "family": "location",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": true,
+      "complete": true,
+      "max_ks": 0.828125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 2.504004760729
+    },
+    {
+      "id": "1005-spread",
+      "family": "spread",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.30078125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.092798230566
+    },
+    {
+      "id": "1005-missing",
+      "family": "missing",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.106893382353,
+      "max_missing_delta": 0.3359375,
+      "max_mean_shift": 0.131070498177
+    },
+    {
+      "id": "1005-dependence",
+      "family": "dependence",
+      "shifted": true,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.11328125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.092795447528
+    },
+    {
+      "id": "1006-nominal",
+      "family": "nominal",
+      "shifted": false,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.08203125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.032030186162
+    },
+    {
+      "id": "1006-location",
+      "family": "location",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": true,
+      "complete": true,
+      "max_ks": 0.84765625,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 2.625928520138
+    },
+    {
+      "id": "1006-spread",
+      "family": "spread",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.2734375,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.032046398026
+    },
+    {
+      "id": "1006-missing",
+      "family": "missing",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.100643382353,
+      "max_missing_delta": 0.3359375,
+      "max_mean_shift": 0.068568124186
+    },
+    {
+      "id": "1006-dependence",
+      "family": "dependence",
+      "shifted": true,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.08203125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.032030186162
+    },
+    {
+      "id": "1007-nominal",
+      "family": "nominal",
+      "shifted": false,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.078125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.047333321655
+    },
+    {
+      "id": "1007-location",
+      "family": "location",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": true,
+      "complete": true,
+      "max_ks": 0.8125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 2.625519170557
+    },
+    {
+      "id": "1007-spread",
+      "family": "spread",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.296875,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.047324177386
+    },
+    {
+      "id": "1007-missing",
+      "family": "missing",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.078814338235,
+      "max_missing_delta": 0.3359375,
+      "max_mean_shift": 0.03826141145
+    },
+    {
+      "id": "1007-dependence",
+      "family": "dependence",
+      "shifted": true,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.078125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.047333321655
+    },
+    {
+      "id": "1008-nominal",
+      "family": "nominal",
+      "shifted": false,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.07421875,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.027116535174
+    },
+    {
+      "id": "1008-location",
+      "family": "location",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": true,
+      "complete": true,
+      "max_ks": 0.86328125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 2.597753110078
+    },
+    {
+      "id": "1008-spread",
+      "family": "spread",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.265625,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.027111366674
+    },
+    {
+      "id": "1008-missing",
+      "family": "missing",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.100260416667,
+      "max_missing_delta": 0.3359375,
+      "max_mean_shift": 0.110745521425
+    },
+    {
+      "id": "1008-dependence",
+      "family": "dependence",
+      "shifted": true,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.07421875,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.027116535174
+    },
+    {
+      "id": "1009-nominal",
+      "family": "nominal",
+      "shifted": false,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.08984375,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.020972073327
+    },
+    {
+      "id": "1009-location",
+      "family": "location",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": true,
+      "complete": true,
+      "max_ks": 0.84375,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 2.614870407303
+    },
+    {
+      "id": "1009-spread",
+      "family": "spread",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.2578125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.020956672055
+    },
+    {
+      "id": "1009-missing",
+      "family": "missing",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.116314338235,
+      "max_missing_delta": 0.3359375,
+      "max_mean_shift": 0.08748710314
+    },
+    {
+      "id": "1009-dependence",
+      "family": "dependence",
+      "shifted": true,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.08984375,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.020972073327
+    },
+    {
+      "id": "1010-nominal",
+      "family": "nominal",
+      "shifted": false,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.1328125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.193265285415
+    },
+    {
+      "id": "1010-location",
+      "family": "location",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": true,
+      "complete": true,
+      "max_ks": 0.8671875,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 2.787163619391
+    },
+    {
+      "id": "1010-spread",
+      "family": "spread",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.2578125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.193283118466
+    },
+    {
+      "id": "1010-missing",
+      "family": "missing",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.140625,
+      "max_missing_delta": 0.3359375,
+      "max_mean_shift": 0.261476468412
+    },
+    {
+      "id": "1010-dependence",
+      "family": "dependence",
+      "shifted": true,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.1328125,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.193265285415
+    },
+    {
+      "id": "1011-nominal",
+      "family": "nominal",
+      "shifted": false,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.0859375,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.026869242328
+    },
+    {
+      "id": "1011-location",
+      "family": "location",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": true,
+      "complete": true,
+      "max_ks": 0.8671875,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 2.6078790407
+    },
+    {
+      "id": "1011-spread",
+      "family": "spread",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.2109375,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.02687679629
+    },
+    {
+      "id": "1011-missing",
+      "family": "missing",
+      "shifted": true,
+      "ks_missing": true,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.126302083333,
+      "max_missing_delta": 0.3359375,
+      "max_mean_shift": 0.092300596785
+    },
+    {
+      "id": "1011-dependence",
+      "family": "dependence",
+      "shifted": true,
+      "ks_missing": false,
+      "mean_only": false,
+      "complete": true,
+      "max_ks": 0.0859375,
+      "max_missing_delta": 0.0,
+      "max_mean_shift": 0.026869242328
+    }
+  ]
+}

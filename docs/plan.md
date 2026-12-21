@@ -21,9 +21,9 @@ Interfaces: parse_json(bytes)->object; reference(payload)->normalized dict; comp
 
 Files: store.py, api.py, expanded cli.py, tests/test_store.py/test_api.py.
 Interfaces: Database.initialize/register/get_reference/create_report/get_report/metrics; create_app(db).
-- [ ] Test immutable names/UUID references, restart persistence, independent-connection conflict, actual SQLite abort rollback, malformed/oversized HTTP and sanitized database failures.
-- [ ] Implement CLI register/analyze/report/serve and bounded streamed HTTP POST. Persist exact reference provenance with each complete report.
-- [ ] Validate real CLI/HTTP integration; scan, push and record CI.
+- [x] Test immutable names/UUID references, restart persistence, independent-connection conflict, actual SQLite abort rollback, malformed/oversized HTTP and sanitized database failures.
+- [x] Implement CLI register/analyze/report/serve and bounded streamed HTTP POST. Persist exact reference provenance with each complete report.
+- [x] Validate real CLI/HTTP integration; scan, push and record CI.
 
 ## 3. Calibration and evaluation
 
