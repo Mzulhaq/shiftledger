@@ -1,0 +1,13 @@
+*
+!Dockerfile
+!requirements-runtime.lock
+!pyproject.toml
+!README.md
+!LICENSE
+!src/
+!src/shiftledger/
+!src/shiftledger/*.py
+!scripts/
+!scripts/*.py
+!data/
+!data/*.json

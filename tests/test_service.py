@@ -1,3 +1,4 @@
+import asyncio
 import json
 import sqlite3
 import subprocess
@@ -275,3 +276,37 @@ def test_cli_invalid_option_value_is_redacted():
         timeout=15,
     )
     assert result.returncode == 2 and json.loads(result.stderr) == {"error": "invalid_arguments"}
+
+
+def test_stream_limit_without_content_length_stops_reading_at_cap(db):
+    app = create_app(db)
+    consumed = []
+    sent = []
+    chunks = iter([b" " * 524288, b" " * 524288, b" ", b"must not read"])
+
+    async def receive():
+        chunk = next(chunks)
+        consumed.append(len(chunk))
+        return {"type": "http.request", "body": chunk, "more_body": True}
+
+    async def send(message):
+        sent.append(message)
+
+    scope = {
+        "type": "http",
+        "asgi": {"version": "3.0"},
+        "http_version": "1.1",
+        "method": "POST",
+        "scheme": "http",
+        "path": "/v1/reports",
+        "raw_path": b"/v1/reports",
+        "query_string": b"",
+        "headers": [(b"content-type", b"application/json")],
+        "client": ("127.0.0.1", 12345),
+        "server": ("127.0.0.1", 8000),
+        "root_path": "",
+    }
+    asyncio.run(app(scope, receive, send))
+    assert consumed == [524288, 524288, 1]
+    assert sent[0]["status"] == 413
+    assert json.loads(sent[1]["body"]) == {"error": "body_too_large"}

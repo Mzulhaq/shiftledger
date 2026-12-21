@@ -28,9 +28,9 @@ Interfaces: Database.initialize/register/get_reference/create_report/get_report/
 ## 3. Calibration and evaluation
 
 Files: scripts/generate_fixtures.py, scripts/evaluate.py, data/reference.json/calibration.json/evaluation.json/results.json, tests/test_evaluation.py, docs/evaluation.md.
-- [ ] Build fixed separate-seed reference/calibration/held-out fixtures with paired nominal/location/spread/missing/dependence scenarios.
-- [ ] Freeze thresholds from nominal calibration only; evaluate both methods without tuning on outcomes. Validate exact counts, reproducibility and known dependence limitation.
-- [ ] Independent review, failing regressions for material findings, full checks, scan/push/CI.
+- [x] Build fixed separate-seed reference/calibration/held-out fixtures with paired nominal/location/spread/missing/dependence scenarios.
+- [x] Freeze thresholds from nominal calibration only; evaluate both methods without tuning on outcomes. Validate exact counts, reproducibility and known dependence limitation.
+- [x] Independent review, failing regressions for material findings, full checks, scan/push/CI.
 
 ## 4. Demo and distribution
 
