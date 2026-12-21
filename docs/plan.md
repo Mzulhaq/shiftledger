@@ -35,9 +35,9 @@ Files: scripts/generate_fixtures.py, scripts/evaluate.py, data/reference.json/ca
 ## 4. Demo and distribution
 
 Files: scripts/demo.py, tests/test_demo.py, Dockerfile/MANIFEST, docs/interview-guide.md/validation.md and README.
-- [ ] Real HTTP demo over a temporary DB proves version registration/report persistence, valid/alert/insufficient/error paths and cleanup.
-- [ ] Build/install clean wheel; run documented setup/demo/evaluation; test nonroot container in CI; finish walkthrough, limits, exercise and two AI-disclosed resume drafts.
-- [ ] Review, validate, scan/push; wait for complete implementation CI.
+- [x] Real HTTP demo over a temporary DB proves version registration/report persistence, valid/alert/insufficient/error paths and cleanup.
+- [x] Build/install clean wheel; run documented setup/demo/evaluation; test nonroot container in CI; finish walkthrough, limits, exercise and two AI-disclosed resume drafts.
+- [x] Review, validate, scan/push; wait for complete implementation CI.
 
 ## 5. Final evidence
 

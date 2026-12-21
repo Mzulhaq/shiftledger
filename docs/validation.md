@@ -1,6 +1,6 @@
 # Validation evidence
 
-Recorded December 21, 2026. This file reports observed commands and outcomes, not performance benchmarks. The local machine uses Windows and Python 3.11.9. Docker is not installed locally, so container execution is delegated to the repository's GitHub Actions Linux runner; its result must be verified before completion.
+Recorded December 21, 2026. This file reports observed commands and outcomes, not performance benchmarks. The local machine uses Windows and Python 3.11.9. Docker is not installed locally; its build, nonroot network-disabled demo and evaluation were verified successfully on the GitHub Actions Linux runner in run 50821113042.
 
 ## Local implementation checks
 
@@ -31,6 +31,7 @@ Final review found that optimized Python could omit demo verification expressed 
 - Foundation `590d5c9`: 35 local tests; [CI run 50818185117](https://github.com/Mzulhaq/shiftledger/actions/runs/50818185117) passed all three platform jobs.
 - Persistence/API `f3029dd`: 60 local tests and real CLI/HTTP smoke; [CI run 50819165001](https://github.com/Mzulhaq/shiftledger/actions/runs/50819165001) passed all three jobs.
 - Frozen evaluation `9f2bd3b`: 66 local tests; [CI run 50819844586](https://github.com/Mzulhaq/shiftledger/actions/runs/50819844586) passed all three jobs.
-- Demo/distribution: local checks, clean wheel verification and final review fixes above passed; expanded remote CI evidence is pending.
+- Demo/distribution `bfda220`: 70 local tests, clean runtime wheel checks and final review fixes passed. [CI run 50821113042](https://github.com/Mzulhaq/shiftledger/actions/runs/50821113042) passed all four jobs: Linux Python 3.11, Linux Python 3.13, Windows Python 3.11, and container. The platform jobs checked dependencies, lint, formatting, tests, fixture/result reproduction, real HTTP demo and distribution builds. The container job built the image and ran both the demo and evaluation as UID 10001 with `--network none`.
+- Final evidence commit: this documentation records the verified implementation run above. Its own exact-SHA CI result and remote/local match are checked after pushing and recorded in the local ledger and public Actions history before the automation marks completion.
 
 Each milestone was implemented, tested, committed and pushed before work on the next milestone. Actual push times, SHAs, checks and final completion state are retained in the local portfolio ledger. Commit dates are genuine; no history was fabricated to simulate elapsed development time. Final exact-commit results are also visible in public Actions history.

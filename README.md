@@ -1,6 +1,6 @@
 # ShiftLedger
 
-**In progress — final verification.** Numeric input monitoring with strict contracts, empirical KS distance, missingness checks and a mean-shift baseline. The service, frozen evaluation and real HTTP demo are implemented; final cross-platform and container CI evidence is pending. See [design](docs/design.md), [validation](docs/validation.md) and [implementation plan](docs/plan.md).
+**Verified portfolio project.** Numeric input monitoring with strict contracts, empirical KS distance, missingness checks and a mean-shift baseline. All 70 tests, the frozen evaluation, real HTTP demo, distribution builds and nonroot container checks passed in [cross-platform CI](https://github.com/Mzulhaq/shiftledger/actions/runs/50821113042). See [design](docs/design.md), [validation](docs/validation.md) and [implementation plan](docs/plan.md).
 
 An API can keep accepting valid JSON while its numeric inputs change. ShiftLedger compares each window with a named, immutable reference and stores a report tied to that exact version. It demonstrates Python backend engineering and input-monitoring evaluation without paid services, external datasets or model downloads.
 
